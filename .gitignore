@@ -1,0 +1,26 @@
+# CMake and compiled output
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+*.o
+*.out
+*.dSYM/
+
+# Xcode user and build data
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+
+# Editors and operating systems
+.DS_Store
+.vscode/
+.idea/
+
+# Local executables from earlier experiments
+double
